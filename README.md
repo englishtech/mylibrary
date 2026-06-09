@@ -25,7 +25,7 @@ my_library/
 ### 🛠 Технологии
 FastAPI, SQLAlchemy 2.0 (async), SQLite, Pydantic v2, Uvicorn, Python 3.10+.
 
-### 📡 Эндпоинты
+### Эндпоинты
 | Метод | Путь | Описание | Статус |
 |---|---|---|---|
 | `POST`   | `/books`       | Добавить книгу               | 201 Created |
@@ -34,7 +34,7 @@ FastAPI, SQLAlchemy 2.0 (async), SQLite, Pydantic v2, Uvicorn, Python 3.10+.
 | `PUT`    | `/books/{id}`  | Полное обновление данных     | 200 OK / 404 |
 | `DELETE` | `/books/{id}`  | Удалить книгу                | 204 No Content / 404 |
 
-### 💻 Примеры запросов (curl)
+### Примеры запросов (curl)
 
 **Создать книгу:**
 ```bash
