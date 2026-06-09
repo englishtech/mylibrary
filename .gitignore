@@ -1,0 +1,7 @@
+.venv/
+.vscode/
+__pycache__/
+models/__pycache__/
+routers/__pycache__/
+schemas/__pycache__/
+library.db
